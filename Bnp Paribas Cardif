@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Baromètre CGP 2024 – Tendances clés | BNP Paribas Cardif</title>
+  <meta name="description" content="Découvrez les tendances 2024 du marché des conseillers en gestion de patrimoine : croissance organique, diversification (ETF, produits structurés, private equity), IA, retraite et prévoyance. Landing page optimisée SEO, inspirée de l’étude Kantar pour BNP Paribas Cardif.">
+  <meta name="keywords" content="conseiller en gestion de patrimoine, CGP, baromètre CGP 2024, diversification de portefeuille, ETF, produits structurés, private equity, assurance-vie, fonds en euros, retraite individuelle, prévoyance individuelle, assurance emprunteur">
+  <meta property="og:title" content="Baromètre CGP 2024 – Tendances clés">
+  <meta property="og:description" content="Croissance, diversification et IA : les leviers 2024 des CGP. LP inspirée du baromètre Kantar – BNP Paribas Cardif.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta name="theme-color" content="#00A64F">
+  <style>
+    :root{--brand:#00A64F;--brand-dark:#008742;--bg:#f6f7f8;--ink:#1d2428;--muted:#5c6b72;--card:#ffffff;--shadow:0 10px 30px rgba(0,0,0,.08);--radius:16px}
+    *{box-sizing:border-box}html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;line-height:1.55}
+    a{color:var(--brand);text-decoration:none}
+    header.topbar{background:var(--brand);color:#fff;padding:12px 20px;display:flex;align-items:center;gap:12px}
+    header.topbar img.logo{width:190px;height:auto;display:block}
+    .container{max-width:1120px;margin:auto;padding:20px}
+    .hero{background:linear-gradient(180deg,#fff,#f8fbf9);border-radius:14px;padding:28px;box-shadow:var(--shadow);position:relative;overflow:hidden; text-align: center;} /* Centered text */
+    .hero .tag{display:inline-block;background:#E9F7EF;color:var(--brand-dark);padding:6px 10px;border-radius:999px;font-weight:600;font-size:.85rem;margin-bottom:12px}
+    .hero h1<img class="header-img" src="https://lh3.googleusercontent.com/image_collection/image_retrieval/12119881067099835066_0" alt="Une image illustrant la planification financière et la technologie.">{margin:8px 0 12px;font-size:1.9rem;line-height:1.18}
+    .hero p.chapo{color:var(--muted);max-width:820px;margin:10px auto; /* Centered chapo */ }
+    .hero img.header-img { max-width: 100%; height: auto; border-radius: 10px; margin-bottom: 20px; } /* Added for the new image */
+    .cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px; justify-content: center;} /* Centered CTA buttons */
+    .btn{display:inline-flex;align-items:center;gap:8px;border-radius:10px;padding:10px 16px;font-weight:700;border:2px solid transparent;cursor:pointer}
+    .btn-primary{background:var(--brand);color:#fff}
+    .btn-primary:hover{background:var(--brand-dark)}
+    .btn-ghost{background:#fff;border-color:#e6e6e6;color:var(--ink)}
+    .grid{display:grid;gap:16px}
+    .grid-3{grid-template-columns:repeat(3,1fr)}
+    .grid-2{grid-template-columns:repeat(2,1fr)}
+    .card{background:var(--card);border-radius:12px;box-shadow:var(--shadow);padding:18px}
+    .kpi{display:flex;align-items:center;gap:12px}
+    .kpi .num{font-size:1.6rem;font-weight:800;color:var(--brand)}
+    .kpi .cap{color:var(--muted);font-size:0.95rem}
+    .section{margin-top:24px}
+    h2{font-size:1.35rem;margin:0 0 10px}
+    h3{font-size:1.05rem;margin:10px 0 8px;color:var(--brand-dark)}
+    ul.clean{margin:0;padding-left:18px}
+    .note{font-size:.9rem;color:var(--muted)}
+    .bars{display:grid;grid-template-columns:1fr;gap:10px;align-items:end}
+    .bar{background:#eef3f2;border-radius:10px;padding:10px;display:flex;flex-direction:column;align-items:flex-start}
+    .bar .b{width:100%;height:8px;background:var(--brand);border-radius:6px;margin-bottom:8px}
+    .bar .lbl{display:flex;justify-content:space-between;width:100%;font-size:.95rem}
+    .visual{display:flex;gap:12px;align-items:center}
+    .visual img{max-width:100%;border-radius:10px}
+    .altdesc{font-size:.9rem;color:var(--muted);margin-top:6px}
+    details{background:#fff;border-radius:10px;box-shadow:var(--shadow);padding:12px;margin-bottom:8px}
+    details summary{cursor:pointer;font-weight:700}
+    footer{color:#fff;background:#0f1516;margin-top:24px}
+    footer .foot{max-width:1120px;margin:auto;padding:18px; display: flex; justify-content: space-between; align-items: center;} /* Footer adjusted for logo */
+    footer .foot .logo { width: 150px; height: auto; } /* Footer logo size */
+    .tiny{font-size:.85rem;color:#c8d0d4}
+    form.form{display:grid;gap:10px;max-width:520px; margin: auto;} /* Centered form */
+    input,select,textarea{padding:10px;border-radius:8px;border:1px solid #e6e6e6;font-size:1rem}
+    label{font-weight:600;font-size:.95rem}
+    .consent{font-size:.9rem;color:var(--muted)}
+    .flex-content { display: flex; align-items: flex-start; gap: 12px; }
+    .flex-content .icon { font-size: 2.5rem; color: var(--brand-dark); }
+    /* New style for the visual placeholder */
+    .visual-placeholder {
+      width: 100%;
+      height: 140px; /* Adjust as needed */
+      background-color: #e9f7ef;
+      border-radius: 10px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 1rem;
+      color: var(--brand-dark);
+      border: 2px dashed var(--brand);
+      text-align: center;
+      padding: 10px;
+      box-sizing: border-box;
+    }
+    @media (max-width:900px){.grid-3{grid-template-columns:1fr}.grid-2{grid-template-columns:1fr}.hero h1{font-size:1.3rem}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <img class="logo" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='320' height='44'><rect width='320' height='44' rx='6' fill='%2300A64F'/><text x='160' y='28' fill='white' font-family='Arial' font-size='16' text-anchor='middle'>BNP PARIBAS CARDIF</text></svg>" alt="BNP Paribas Cardif">
+  </header>
+
+  <main class="container" id="main">
+    <section class="hero" id="top">
+      <span class="tag">Étude marché • Baromètre CGP 2024</span>
+      <h1 style="text-align: center;">CGP 2024 : diversification, croissance organique et IA pour mieux servir vos clients</h1>
+
+       <p class="chapo"style="text-align: center;">Ce baromètre exclusif, réalisé par Kantar pour BNP Paribas Cardif, révèle les tendances qui façonnent l'avenir de la gestion de patrimoine. L'année 2024 se dessine sous le signe de l'évolution, où les Conseillers en Gestion de Patrimoine (CGP) s'appuient sur la <b>croissance organique</b> et une <b>diversification audacieuse</b> de leurs portefeuilles. Des produits phares comme les <b>ETF</b>, les <b>produits structurés</b> et le <b>private equity</b> sont au cœur des stratégies, complétés par l'essor de <b>l'intelligence artificielle</b> comme levier d'efficacité. De plus, les solutions <b>d’assurance-vie</b>, de <b>retraite</b> et de <b>prévoyance</b> s’affirment comme des piliers essentiels pour la fidélisation client. Pour une analyse complète de ces dynamiques et bien d'autres enseignements, téléchargez la synthèse en remplissant le formulaire ci-dessous.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#form-download" aria-label="Aller au formulaire pour téléchargement">Télécharger la synthèse</a>
+        <a class="btn btn-ghost" href="#faq">Voir la FAQ</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="grid grid-3">
+        <div class="card kpi"><div class="num" data-count="67">67%</div><div class="cap">des CGP ont augmenté leur clientèle</div></div>
+        <div class="card kpi"><div class="num" data-count="82">82%</div><div class="cap">visent la croissance organique à 5 ans</div></div>
+        <div class="card kpi"><div class="num" data-count="83">83%</div><div class="cap">voient des perspectives importantes</div></div>
+      </div>
+      <p class="note">Source : Baromètre CGP 2024 (Kantar pour BNP Paribas Cardif). Pour détails : voir le communiqué officiel.</p>
+    </section>
+
+    <section class="section grid grid-2">
+      <div class="card">
+        <div class="flex-content">
+          <div class="icon">✨</div>
+          <div>
+            <h2>Besoins et opportunités</h2>
+            <p>Le marché de la gestion de patrimoine évolue, et les attentes des clients se complexifient. Ils ne cherchent plus seulement des produits, mais une véritable stratégie patrimoniale qui allie sécurité et performance. En réponse, les CGP se positionnent comme des architectes de solutions financières, combinant habilement des instruments comme les fonds en euros pour la liquidité et la sérénité, avec des options plus dynamiques telles que les ETF et les produits structurés. Cette approche diversifiée est la clé pour bâtir des portefeuilles résilients et optimisés. L'intégration d'une offre globale incluant l'assurance-vie, la retraite individuelle et collective, ainsi que la prévoyance permet non seulement de répondre à l'ensemble des besoins de la clientèle, mais aussi de renforcer la fidélisation sur le long terme.</p>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <h2>Produits prospectés par les CGP</h2>
+        <div class="bars" id="bars1" aria-label="Popularité des solutions d’investissement">
+          <div class="bar" data-val="48"><div class="b" style="width:48%"></div><div class="lbl"><span>ETF</span><strong>48%</strong></div></div>
+          <div class="bar" data-val="39"><div class="b" style="width:39%"></div><div class="lbl"><span>Produits structurés</span><strong>39%</strong></div></div>
+          <div class="bar" data-val="32"><div class="b" style="width:32%"></div><div class="lbl"><span>Private equity</span><strong>32%</strong></div></div>
+          <div class="bar" data-val="31"><div class="b" style="width:31%"></div><div class="lbl"><span>Fonds en euros (4ᵉ position)</span><strong>31%</strong></div></div>
+        </div>
+       
+      </div>
+    </section>
+
+    <section class="section card">
+      <h2>Hors assurance-vie : retraite et protection</h2>
+      <p>Pour optimiser la valeur vie client et consolider leur relation de confiance, les CGP élargissent leur offre au-delà de l'assurance-vie. Les intentions d'intensification des propositions se concentrent sur : retraite individuelle (39%), retraite collective (26%), prévoyance individuelle (27%) et assurance emprunteur (23%). Ces produits de protection et d'épargne à long terme sont essentiels pour sécuriser l'avenir financier des clients.</p>
+    </section>
+
+    <section class="section grid grid-2">
+      <div class="card flex">
+        <div class="visual" style="gap:12px">
+                    </div>
+          <div>
+            <h2>Intelligence artificielle</h2>
+            <p>L'IA n'est plus une simple tendance, elle devient un outil incontournable pour 82% des CGP. Actuellement, 24% l'utilisent déjà, tandis que 50% envisagent son adoption prochaine. Ses applications les plus prometteuses concernent la veille réglementaire automatisée et l'aide à la sélection de produits, permettant un conseil plus pertinent et conforme.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Consolidation</h2>
+        <p>Le marché de la gestion de patrimoine est en pleine transformation, comme en témoignent les intentions de consolidation : 41% des cabinets envisagent une acquisition et 46% une cession. Cette dynamique de fusions-acquisitions souligne l'importance de la structuration des cabinets et de la documentation rigoureuse pour préparer la croissance ou la transmission dans un secteur en constante évolution.</p>
+      </div>
+    </section>
+
+    <section class="section card" id="form-download">
+      <h2>Télécharger la synthèse (PDF)</h2>
+      <p>Veuillez remplir le formulaire ci-dessous pour recevoir la synthèse complète en PDF.</p>
+      <form class="form" id="downloadForm" method="post" action="#" onsubmit="return handleSubmit(event);">
+        <div><label for="prenom">Prénom</label><input id="prenom" name="prenom" type="text" required></div>
+        <div><label for="nom">Nom</label><input id="nom" name="nom" type="text" required></div>
+        <div><label for="tel">Téléphone</label><input id="tel" name="tel" type="tel" required pattern='[0-9+(). -]{6,}' placeholder='+33 6 12 34 56 78'></div>
+        <div><label for="email">Email</label><input id="email" name="email" type="email" required placeholder='prenom.nom@exemple.com'></div>
+        <div><label for="client">Êtes-vous client BNP Paribas Cardif ?</label>
+          <select id="client" name="client" required>
+            <option value=''>-- sélectionnez --</option><option value='oui'>Oui</option><option value='non'>Non</option>
+          </select></div>
+        <div><label class="consent"><input type="checkbox" id="consent" required> J'accepte que mes données soient utilisées pour l'envoi du rapport et le contact commercial (RGPD).</label></div>
+        <div><button class="btn btn-primary" type="submit">Télécharger la synthèse (PDF)</button></div>
+        <div id="formMsg" class="note" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+
+    <section class="section" id="faq">
+      <h2>FAQ</h2>
+      <details><summary>Le fonds en euros reste-t-il pertinent ?</summary><p>Oui, le fonds en euros conserve toute sa pertinence. Il demeure un pilier de la stratégie d'investissement pour sa sécurité et sa liquidité, des qualités particulièrement recherchées par les clients. Le baromètre confirme sa popularité, indiquant qu'il est la 4ᵉ solution la plus recherchée et que 31% des CGP prévoient d'intensifier leur offre dans ce domaine.</p></details>
+      <details><summary>Comment attirer une clientèle plus jeune ?</summary><p>Pour séduire une clientèle plus jeune et digitalement native, il est essentiel d'adopter une approche moderne : proposer des tarifs accessibles (notamment via des produits comme les ETF), développer des parcours digitaux fluides, et offrir des contenus éducatifs pertinents sur des thématiques qui les intéressent, telles que l'investissement durable et les technologies.</p></details>
+      <details><summary>Quels leviers IA actionnables rapidement ?</summary><p>Les CGP peuvent commencer à intégrer l'IA de manière efficace et rapide en automatisant la veille réglementaire, en générant des notes client personnalisées, en utilisant des outils pour le filtrage de produits selon des critères précis, et en créant des templates de reporting standardisés pour gagner en productivité.</p></details>
+      <details><summary>Quelle est la place de l'investissement durable ?</summary><p>L'investissement durable, notamment les fonds ESG (Environnement, Social et Gouvernance), est une tendance de fond. Les clients sont de plus en plus sensibles à l'impact de leurs placements et recherchent des solutions qui allient performance financière et valeurs éthiques. C'est un axe de différenciation majeur pour les CGP.</p></details>
+      <details><summary>Comment le Private Equity s'intègre-t-il dans une stratégie de diversification ?</summary><p>Le Private Equity (capital-investissement) permet d'accéder à des actifs non cotés et offre un potentiel de rendement élevé sur le long terme. Il s'inscrit comme un excellent outil de diversification pour les clients avertis, réduisant la dépendance aux marchés boursiers traditionnels et ouvrant des perspectives de croissance uniques. Le baromètre montre une augmentation de l'intérêt des CGP pour ce type de produits (32%).</p></details>
+    </section>
+
+    <p class="note tiny">© BNP Paribas Cardif</p>
+  </main>
+
+  <footer>
+    <div class="foot">
+      <img class="logo" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='190' height='26'><rect width='190' height='26' rx='4' fill='%230f1516'/><text x='95' y='18' fill='white' font-family='Arial' font-size='12' text-anchor='middle'>BNP PARIBAS CARDIF</text></svg>" alt="BNP Paribas Cardif">
+      <div class="tiny">Mentions légales – Données personnelles – Cookies.</div>
+    </div>
+  </footer>
+
+<script>
+// Simple animations & interactivity
+document.querySelectorAll('.num').forEach(el=>{const target=+el.dataset.count||parseInt(el.textContent);let n=0;const step=()=>{n+=Math.max(1,Math.round(target/30));if(n>=target){n=target;}el.textContent=n+'%';if(n<target)requestAnimationFrame(step);} ;step();});
+// Form handler: opens the PDF located in same folder
+function handleSubmit(e){e.preventDefault();const form=document.getElementById('downloadForm');const msg=document.getElementById('formMsg');if(!form.reportValidity()){msg.textContent='Veuillez remplir correctement le formulaire.';return false;}msg.textContent='Merci. Préparation du téléchargement...';const pdfUrl='Synthese_Barometre_CGP_2024.pdf';window.open(pdfUrl,'_blank');msg.textContent='Téléchargement lancé.';return false;}
+</script>
+</body>
+</html>
